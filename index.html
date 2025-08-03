@@ -19,6 +19,14 @@
   <body>
     <!-- Header -->
     <header class="navbar">
+        <!-- my changes -->
+        <button id="theme-toggle" class="theme-toggle" aria-label="Toggle Theme">
+  <span class="icon sun">☀️</span>
+  <span class="icon moon">🌙</span>
+</button>
+
+
+
       <div class="navbar-left">
         <div class="logo">NotesVault</div>
       </div>
@@ -412,6 +420,8 @@
     </footer>
 
     <!-- JS -->
+     <script src="theme.js"></script>
+
     <script>
       document.getElementById("year").textContent = new Date().getFullYear();
     </script>

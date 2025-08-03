@@ -1829,3 +1829,74 @@ main {
     padding: 10px 0;
   }
 }
+/* my changes */
+/* === Theme Toggle Button === */
+ .theme-toggle {
+  position: fixed;
+  top: 1.2rem;
+  right: 1.2rem;
+  width: 3rem;
+  height: 3rem;
+  background: linear-gradient(145deg, #ffffff, #f0f0f0);
+  border: none;
+  border-radius: 50%;
+  cursor: pointer;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  display: grid;
+  place-items: center;
+  transition: all 0.3s ease;
+  z-index: 100;
+  font-size: 1.4rem;
+}
+
+.theme-toggle .icon {
+  position: absolute;
+  opacity: 0;
+  transition: opacity 0.3s ease, transform 0.3s ease;
+  transform: scale(0.6);
+}
+
+.theme-toggle .sun {
+  opacity: 1;
+  color: #fbbf24;
+}
+
+.dark-mode .theme-toggle {
+  background: linear-gradient(145deg, #1e1e1e, #2e2e2e);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+}
+
+.dark-mode .theme-toggle .sun {
+  opacity: 0;
+  transform: scale(0.6);
+}
+
+.dark-mode .theme-toggle .moon {
+  opacity: 1;
+  transform: scale(1);
+  color: #93c5fd;
+}
+/* === Light Theme Defaults === */
+body {
+  background-color: #f9f9f9;
+  color: #222;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* === Dark Theme Defaults === */
+body.dark-mode {
+  background-color: #121212;
+  color: #9a9797;
+}
+
+/* Optional: card, nav, section base theme styles */ 
+ .card, .nav, .section {
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+body.dark-mode .card,
+body.dark-mode .nav,
+body.dark-mode .section {
+  background-color: #1e1e1e;
+  color: #908c8c;
+} 

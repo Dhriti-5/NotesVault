@@ -40,7 +40,7 @@
 }
 
 /* Radial mask for aurora effect */
-.aurora-inner::after {
+/* .aurora-inner::after {
   content: "";
   position: absolute;
   inset: 0;
